@@ -1,4 +1,4 @@
-package com.codeking.crm.domain;
+package com.zpsystems.crm.domain.person;
 
 public enum Gender {
     MALE("Male", "M"),
@@ -14,8 +14,12 @@ public enum Gender {
         this.shortCode = shortCode;
     }
 
-    public String label()     { return label; }
-    public String shortCode() { return shortCode; }
+    public String label()     {
+        return label;
+    }
+    public String shortCode() {
+        return shortCode;
+    }
 
     /** Accepts M/F/N/U or full words (case-insensitive). */
     public static Gender fromInput(String input) {
@@ -37,5 +41,7 @@ public enum Gender {
         }
     }
 
-    @Override public String toString() { return label; }
+    @Override public String toString() {
+        return label;
+    }
 }

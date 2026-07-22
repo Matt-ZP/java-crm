@@ -1,4 +1,4 @@
-package com.codeking.crm.domain;
+package com.zpsystems.crm.domain.person;
 
 public enum Relationship {
     PARENT,

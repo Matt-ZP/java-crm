@@ -1,4 +1,6 @@
-package com.codeking.crm.domain;
+package com.zpsystems.crm.domain.person;
+
+import com.zpsystems.crm.domain.contact.ContactDetails;
 
 import java.time.LocalDate;
 
